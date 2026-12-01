@@ -1,5 +1,5 @@
 # SOC
-## JetBrains TeamCity Task
+## JetBrains TeamCity Activity
 Scenario narrates that an attacker was able to exploit a vuln and gain access to web server, allowing them to upload webshells and gain full access of the system.
 A PCAP file had been provided for analysis, including understanding the timeline and methodology of the whole attack.
 
