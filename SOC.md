@@ -10,3 +10,4 @@ A PCAP file had been provided for analysis, including understanding the timeline
 | 2 | Server version | `ip.src==23.158.56.196 && http contains "server"` | Filtered to show attacker's HTTP traffic and searched for "server". HTTP stream revealed the web server software and version in the server's response, the latter helping in knowing which vulns could be exploited specific to that version. |
 | 3 | Vulnerability | Searched vulnerabilities specific to version 2023.11.3 | Looked up vulnerabilities present in version 2023.11.3 of the web server (CVE-2024-27198). |
 | 4 | Username and Password | `ip.src==23.158.56.196 && http.request.uri contains "/users"` |Filtered to find packets from attacker containing "/users" within the URI request; followed HTTP stream to find the username and password attacker logged in with, along with the role.|
+| 5 | Name of attacker's malicious file | | 
