@@ -4,4 +4,3 @@
 
 
 – (PATHWAY) Began SOC Analyst Prerequisites path: https://academy.hackthebox.com/app/paths/400/details  
-  – 
