@@ -5,3 +5,4 @@
 
 – (PATHWAY) Began SOC Analyst Prerequisites path: https://academy.hackthebox.com/app/paths/400/details  
   - (MODULE) Completed Intro to Bash Scripting: https://academy.hackthebox.com/achievement/2327347/21
+  - (MODULE) Completed Linux Fundamentals: https://academy.hackthebox.com/achievement/badge/6396742d-f46f-11f1-8591-0affe7dfeb45
